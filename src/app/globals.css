@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+:root {
+  --rel-black: #111111;
+  --rel-gold: #c9a24b;
+  --rel-light-gold: #e0bd68;
+  --rel-white: #ffffff;
+  --rel-gray: #f5f5f5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--rel-white);
+  color: var(--rel-black);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+}
